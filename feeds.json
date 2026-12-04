@@ -1,4 +1,5 @@
-{"v":1,"generated":"2026-12-01T22:53:19Z","sources":{"cisa":{"name":"CISA","lang":"en","home":"https://www.cisa.gov/","license":"Public domain (17 U.S.C. § 105); KEV data CC0 1.0"}},"items":[
+{"v":1,"generated":"2026-12-04T11:07:19Z","sources":{"cisa":{"name":"CISA","lang":"en","home":"https://www.cisa.gov/","license":"Public domain (17 U.S.C. § 105); KEV data CC0 1.0"}},"items":[
+{"title":"Known exploited vulnerability added to the KEV catalog: Acronis Backup (CVE-2026-87887)","link":"https://www.cisa.gov/known-exploited-vulnerabilities-catalog","date":"2026-12-03T12:00:00Z","source":"cisa","tag":"alert"},
 {"title":"OFFIS DCMTK (DICOM Toolkit)","link":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02","date":"2026-12-01T06:00:00Z","source":"cisa","tag":"medical"},
 {"title":"Nextgen Healthcare Mirth Connect","link":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01","date":"2026-12-01T06:00:00Z","source":"cisa","tag":"medical"},
 {"title":"WAGO OS Linux","link":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01","date":"2026-12-01T06:00:00Z","source":"cisa","tag":"ics"},
