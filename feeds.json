@@ -1,4 +1,5 @@
-{"v":1,"generated":"2026-12-09T21:25:18Z","sources":{"cisa":{"name":"CISA","lang":"en","home":"https://www.cisa.gov/","license":"Public domain (17 U.S.C. § 105); KEV data CC0 1.0"}},"items":[
+{"v":1,"generated":"2026-12-10T10:32:01Z","sources":{"cisa":{"name":"CISA","lang":"en","home":"https://www.cisa.gov/","license":"Public domain (17 U.S.C. § 105); KEV data CC0 1.0"}},"items":[
+{"title":"6 known exploited vulnerabilities added to the KEV catalog: Cisco Secure Email Gateway (CVE-2026-131530), Microsoft .NET Framework (CVE-2026-142748), F5 AI Guardrails and Red Team (CVE-2026-144435) and 3 more","link":"https://www.cisa.gov/known-exploited-vulnerabilities-catalog","date":"2026-12-09T12:00:00Z","source":"cisa","tag":"alert"},
 {"title":"CISA Malcolm","link":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02","date":"2026-12-08T06:00:00Z","source":"cisa","tag":"ics"},
 {"title":"CEFALY Connected","link":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01","date":"2026-12-08T06:00:00Z","source":"cisa","tag":"ics"},
 {"title":"Known exploited vulnerability added to the KEV catalog: Microsoft Exchange Server (CVE-2026-145693)","link":"https://www.cisa.gov/known-exploited-vulnerabilities-catalog","date":"2026-12-07T12:00:00Z","source":"cisa","tag":"alert"},
