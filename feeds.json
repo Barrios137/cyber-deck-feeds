@@ -1,5 +1,5 @@
-{"v":1,"generated":"2026-12-17T22:17:07Z","sources":{"cisa":{"name":"CISA","lang":"en","home":"https://www.cisa.gov/","license":"Public domain (17 U.S.C. § 105); KEV data CC0 1.0"}},"items":[
-{"title":"2 known exploited vulnerabilities added to the KEV catalog: Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754), Drupal Core (CVE-2026-154269)","link":"https://www.cisa.gov/known-exploited-vulnerabilities-catalog","date":"2026-12-17T12:00:00Z","source":"cisa","tag":"alert"},
+{"v":1,"generated":"2026-12-18T01:34:18Z","sources":{"cisa":{"name":"CISA","lang":"en","home":"https://www.cisa.gov/","license":"Public domain (17 U.S.C. § 105); KEV data CC0 1.0"}},"items":[
+{"title":"3 known exploited vulnerabilities added to the KEV catalog: Ping Identity PingAM (CVE-2026-133146), Barracuda Networks Email Security Gateway (ESG) (CVE-2026-151754), Drupal Core (CVE-2026-154269)","link":"https://www.cisa.gov/known-exploited-vulnerabilities-catalog","date":"2026-12-17T12:00:00Z","source":"cisa","tag":"alert"},
 {"title":"Tycon Systems TPDIN-SC48-20","link":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09","date":"2026-12-17T06:00:00Z","source":"cisa","tag":"ics"},
 {"title":"Tozed Kangwei ZLT X300 5G CPE Router","link":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08","date":"2026-12-17T06:00:00Z","source":"cisa","tag":"ics"},
 {"title":"Tenda Technology Co. HG15","link":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07","date":"2026-12-17T06:00:00Z","source":"cisa","tag":"ics"},
